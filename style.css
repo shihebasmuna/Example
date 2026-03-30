@@ -1,0 +1,95 @@
+body {
+    background-color: #0f172a; /* Darker blue like the screenshot */
+    color: #e2e8f0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0 0 50px 0;
+}
+
+#timer-box {
+    background-color: #b91c1c;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+#room-title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.intro-text {
+    padding-left: 20px;
+    font-size: 0.9rem;
+}
+
+h2 {
+    background-color: #1e293b; /* Dark header bar */
+    padding: 10px 20px;
+    margin-top: 30px;
+    font-size: 1.2rem;
+    border-bottom: 1px solid #334155;
+}
+
+p, ol, ul {
+    padding-left: 40px;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.image-container {
+    text-align: center;
+    padding: 20px;
+}
+
+#room-image {
+    max-width: 200px;
+    border: 1px solid #4dfd4d; /* Matching your green logo border */
+}
+
+/* Table Styling */
+table {
+    width: 95%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid #334155;
+    padding: 12px;
+}
+
+th {
+    background-color: #0f172a;
+}
+
+.status-jammed {
+    color: #f87171; /* Light red for jammed status */
+}
+
+/* Controls */
+.lock-controls {
+    padding-left: 20px;
+}
+
+#door-code {
+    padding: 5px;
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: white;
+}
+
+#submit-code {
+    cursor: pointer;
+    background: #e2e8f0;
+    border: none;
+    padding: 5px 15px;
+}
+
+.clue:hover {
+    cursor: pointer;
+    color: #4dfd4d;
+}
