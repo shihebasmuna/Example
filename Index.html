@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Escape Room</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="timer-box">You have 20 minutes before the school alarm system activates. Hurry!</div>
+
+  <h1 id="room-title">My Escape Room</h1>
+  <p class="intro-text">Welcome! Work through puzzles to escape.</p>
+
+  <section>
+    <h2>Story So Far</h2>
+    <p>You wake up in an empty classroom after hours. Something feels wrong.</p>
+  </section>
+
+  <section>
+    <h2>Your Objective</h2>
+    <p>Search the room, gather clues, and unlock the exit before time runs out.</p>
+    <ol>
+      <li>Check the desk.</li>
+      <li>Examine the whiteboard.</li>
+      <li>Search the bookshelf.</li>
+      <li>Decode the hidden message.</li>
+      <li>Open the locked door.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Room Image</h2>
+    <div class="image-container">
+       <img id="room-image" src="Design Logo Escape.png" alt="Escape Room Logo">
+    </div>
+  </section>
+
+  <section>
+    <h2>Possible Clues</h2>
+    <ul>
+      <li class="clue">A note under the desk</li>
+      <li class="clue">Numbers on the board</li>
+      <li>A locked drawer</li>
+      <li>A poster with circled letters</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Locked Objects</h2>
+    <table id="locked-objects">
+      <thead>
+        <tr>
+          <th>Object</th>
+          <th>Status</th>
+          <th>Hint</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Door</td>
+          <td>Locked</td>
+          <td>Needs a 4-digit code</td>
+        </tr>
+        <tr>
+          <td>Desk drawer</td>
+          <td class="status-jammed">Jammed</td>
+          <td>Might open with leverage</td>
+        </tr>
+        <tr>
+          <td>Cabinet</td>
+          <td>Locked</td>
+          <td>Key could be hidden nearby <p id="secret-message" style="display:none;"></p></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Door Lock</h2>
+    <div class="lock-controls">
+      <input id="door-code" type="text" placeholder="Enter 4-digit code">
+      <button id="submit-code">Unlock</button>
+    </div>
+    <p id="code-result"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
